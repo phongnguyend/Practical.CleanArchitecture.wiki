@@ -26,7 +26,7 @@ dotnet ef database update --context ConfigurationDbContext
 dotnet ef database update --context PersistedGrantDbContext
 ```
 
-## Configure Storage
+## Configure File Storage
 
 - Open [ClassifiedAds.WebMVC/appsettings.json](/phongnguyend/Practical.CleanArchitecture/blob/master/src/ClassifiedAds.Projects/ClassifiedAds.WebMVC/appsettings.json) and jump to **Storage** section.
 ```js
