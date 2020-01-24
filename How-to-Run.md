@@ -4,21 +4,21 @@
 
 | Project  | Configuration File | Configuration Key |
 | -------- | ------------------ | ----------------- |
-| ClassifiedAds.Migrator | [appsettings.json](/src/ClassifiedAds.Projects/ClassifiedAds.Migrator/appsettings.json) | ConnectionStrings:ClassifiedAds |
+| ClassifiedAds.Migrator | [appsettings.json](/phongnguyend/Practical.CleanArchitecture/blob/master/src/ClassifiedAds.Projects/ClassifiedAds.Migrator/appsettings.json) | ConnectionStrings:ClassifiedAds |
 | ClassifiedAds.BackgroundServices | [appsettings.json](/src/ClassifiedAds.Projects/ClassifiedAds.BackgroundServices/appsettings.json) | ConnectionStrings:ClassifiedAds |
-| ClassifiedAds.GRPC | [appsettings.json](/src/ClassifiedAds.Projects/ClassifiedAds.GRPC/appsettings.json) | ConnectionStrings:ClassifiedAds |
-| ClassifiedAds.IdentityServer | [appsettings.json](/src/ClassifiedAds.Projects/ClassifiedAds.IdentityServer/appsettings.json) | ConnectionStrings:ClassifiedAds |
-| ClassifiedAds.NotificationServer | [appsettings.json](/src/ClassifiedAds.Projects/ClassifiedAds.NotificationServer/appsettings.json) | |
-| ClassifiedAds.WebAPI | [appsettings.json](/src/ClassifiedAds.Projects/ClassifiedAds.WebAPI/appsettings.json) | ConnectionStrings:ClassifiedAds |
-| ClassifiedAds.WebMVC | [appsettings.json](/src/ClassifiedAds.Projects/ClassifiedAds.WebMVC/appsettings.json) | ConnectionStrings:ClassifiedAds |
-| ClassifiedAds.GraphQL | [appsettings.json](/src/ClassifiedAds.Projects/ClassifiedAds.GraphQL/appsettings.json) | ConnectionStrings:ClassifiedAds |
-| ClassifiedAds.Ocelot | [appsettings.json](/src/ClassifiedAds.Projects/ClassifiedAds.Ocelot/appsettings.json) |  |
+| ClassifiedAds.GRPC | [appsettings.json](/phongnguyend/Practical.CleanArchitecture/blob/master/src/ClassifiedAds.Projects/ClassifiedAds.GRPC/appsettings.json) | ConnectionStrings:ClassifiedAds |
+| ClassifiedAds.IdentityServer | [appsettings.json](/phongnguyend/Practical.CleanArchitecture/blob/master/src/ClassifiedAds.Projects/ClassifiedAds.IdentityServer/appsettings.json) | ConnectionStrings:ClassifiedAds |
+| ClassifiedAds.NotificationServer | [appsettings.json](/phongnguyend/Practical.CleanArchitecture/blob/master/src/ClassifiedAds.Projects/ClassifiedAds.NotificationServer/appsettings.json) | |
+| ClassifiedAds.WebAPI | [appsettings.json](/phongnguyend/Practical.CleanArchitecture/blob/master/src/ClassifiedAds.Projects/ClassifiedAds.WebAPI/appsettings.json) | ConnectionStrings:ClassifiedAds |
+| ClassifiedAds.WebMVC | [appsettings.json](/phongnguyend/Practical.CleanArchitecture/blob/master/src/ClassifiedAds.Projects/ClassifiedAds.WebMVC/appsettings.json) | ConnectionStrings:ClassifiedAds |
+| ClassifiedAds.GraphQL | [appsettings.json](/phongnguyend/Practical.CleanArchitecture/blob/master/src/ClassifiedAds.Projects/ClassifiedAds.GraphQL/appsettings.json) | ConnectionStrings:ClassifiedAds |
+| ClassifiedAds.Ocelot | [appsettings.json](/phongnguyend/Practical.CleanArchitecture/blob/master/src/ClassifiedAds.Projects/ClassifiedAds.Ocelot/appsettings.json) |  |
 
 - Install **dotnet-ef** cli:
 ```
 dotnet tool install --global dotnet-ef --version="3.1"
 ```
-- Navigate to [ClassifiedAds.Migrator](/src/ClassifiedAds.Projects/ClassifiedAds.Migrator/) and run these commands:
+- Navigate to [ClassifiedAds.Migrator](/phongnguyend/Practical.CleanArchitecture/blob/master/src/ClassifiedAds.Projects/ClassifiedAds.Migrator/) and run these commands:
 ```
 dotnet ef migrations add Init --context AdsDbContext
 dotnet ef database update --context AdsDbContext
@@ -28,7 +28,7 @@ dotnet ef database update --context PersistedGrantDbContext
 
 ## Configure Storage
 
-- Open [ClassifiedAds.WebMVC/appsettings.json](/src/ClassifiedAds.Projects/ClassifiedAds.WebMVC/appsettings.json) and jump to **Storage** section.
+- Open [ClassifiedAds.WebMVC/appsettings.json](/phongnguyend/Practical.CleanArchitecture/blob/master/src/ClassifiedAds.Projects/ClassifiedAds.WebMVC/appsettings.json) and jump to **Storage** section.
 ```js
 "Storage": {
   "Provider": "Local",
@@ -71,7 +71,7 @@ dotnet ef database update --context PersistedGrantDbContext
 
 ## Configure Message Broker
 
-- Open [ClassifiedAds.WebMVC/appsettings.json](/src/ClassifiedAds.Projects/ClassifiedAds.WebMVC/appsettings.json) and jump to **MessageBroker** section.
+- Open [ClassifiedAds.WebMVC/appsettings.json](/phongnguyend/Practical.CleanArchitecture/blob/master/src/ClassifiedAds.Projects/ClassifiedAds.WebMVC/appsettings.json) and jump to **MessageBroker** section.
 ```js
 "MessageBroker": {
   "Provider": "RabbitMQ",
