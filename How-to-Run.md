@@ -5,7 +5,7 @@
 | Project  | Configuration File | Configuration Key |
 | -------- | ------------------ | ----------------- |
 | ClassifiedAds.Migrator | [appsettings.json](/phongnguyend/Practical.CleanArchitecture/blob/master/src/ClassifiedAds.Projects/ClassifiedAds.Migrator/appsettings.json) | ConnectionStrings:ClassifiedAds |
-| ClassifiedAds.BackgroundServices | [appsettings.json](/src/ClassifiedAds.Projects/ClassifiedAds.BackgroundServices/appsettings.json) | ConnectionStrings:ClassifiedAds |
+| ClassifiedAds.BackgroundServices | [appsettings.json](/phongnguyend/Practical.CleanArchitecture/blob/master/src/ClassifiedAds.Projects/ClassifiedAds.BackgroundServices/appsettings.json) | ConnectionStrings:ClassifiedAds |
 | ClassifiedAds.GRPC | [appsettings.json](/phongnguyend/Practical.CleanArchitecture/blob/master/src/ClassifiedAds.Projects/ClassifiedAds.GRPC/appsettings.json) | ConnectionStrings:ClassifiedAds |
 | ClassifiedAds.IdentityServer | [appsettings.json](/phongnguyend/Practical.CleanArchitecture/blob/master/src/ClassifiedAds.Projects/ClassifiedAds.IdentityServer/appsettings.json) | ConnectionStrings:ClassifiedAds |
 | ClassifiedAds.NotificationServer | [appsettings.json](/phongnguyend/Practical.CleanArchitecture/blob/master/src/ClassifiedAds.Projects/ClassifiedAds.NotificationServer/appsettings.json) | |
