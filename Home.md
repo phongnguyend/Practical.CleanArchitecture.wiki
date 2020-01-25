@@ -14,18 +14,18 @@
 
 
 # Classic Three-layer Architecture
-![alt text](/phongnguyend/Practical.CleanArchitecture/blob/master/docs/imgs/Classic-Three-layer-Architecture.png)
+![alt text](/phongnguyend/Practical.CleanArchitecture/blob/master/docs/imgs/classic-three-layer-architecture.png)
 
 
 # Modern Four-layer Architecture
-![alt text](/phongnguyend/Practical.CleanArchitecture/blob/master/docs/imgs/Modern-Four-layer-Architecture.png)
+![alt text](/phongnguyend/Practical.CleanArchitecture/blob/master/docs/imgs/modern-four-layer-architecture.png)
 
 
 # Layer Dependencies
-![alt text](/phongnguyend/Practical.CleanArchitecture/blob/master/docs/imgs/Layer-Dependencies.png)
+![alt text](/phongnguyend/Practical.CleanArchitecture/blob/master/docs/imgs/layer-dependencies.png)
 
 # Layer Examples
-![alt text](/phongnguyend/Practical.CleanArchitecture/blob/master/docs/imgs/Layer-Examples.png)
+![alt text](/phongnguyend/Practical.CleanArchitecture/blob/master/docs/imgs/layer-examples.png)
 
 # Solution Structure
 ![alt text](/phongnguyend/Practical.CleanArchitecture/blob/master/docs/imgs/code-solution-structure.png)
