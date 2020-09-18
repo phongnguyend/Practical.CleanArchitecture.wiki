@@ -1,3 +1,11 @@
+- [x] Audit Logs
+  + [x] Monolith
+  + [x] ModularMonolith
+  + [ ] Microservices
+  + [ ] Blazor
+  + [x] Angular
+  + [x] ReactJs
+  + [x] VueJs
 - [x] Products Management
   + [x] Monolith
   + [x] ModularMonolith
