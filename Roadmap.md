@@ -36,7 +36,7 @@
   + [ ] Microservices
   + [ ] Blazor  
   + [x] Angular
-  + [ ] ReactJs
+  + [x] ReactJs
   + [x] VueJs
 - [ ] Roles Management
 - [ ] Secrets Management
