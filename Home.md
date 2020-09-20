@@ -38,7 +38,7 @@
   + [ ] Blazor  
   + [x] Angular
   + [ ] ReactJs
-  + [ ] VueJs
+  + [x] VueJs
 - [ ] Roles Management
 - [ ] Secrets Management
 - [ ] Deadline Management
