@@ -35,7 +35,7 @@
   + [x] ModularMonolith
   + [ ] Microservices
   + [ ] Blazor  
-  + [ ] Angular
+  + [x] Angular
   + [ ] ReactJs
   + [ ] VueJs
 - [ ] Roles Management
