@@ -9,7 +9,7 @@
 - [x] Products Management
   + [x] Monolith
   + [x] ModularMonolith
-  + [ ] Microservices
+  + [x] Microservices
   + [x] Blazor
   + [x] Angular
   + [x] ReactJs
@@ -17,7 +17,7 @@
 - [x] [(#48) Files Management](https://github.com/phongnguyend/Practical.CleanArchitecture/issues/48)
   + [x] Monolith
   + [x] ModularMonolith
-  + [ ] Microservices
+  + [x] Microservices
   + [ ] Blazor
   + [x] Angular
   + [x] ReactJs
@@ -25,7 +25,7 @@
 - [x] [(#49) Users Management](https://github.com/phongnguyend/Practical.CleanArchitecture/issues/49)
   + [x] Monolith
   + [x] ModularMonolith
-  + [ ] Microservices
+  + [x] Microservices
   + [ ] Blazor
   + [x] Angular
   + [x] ReactJs
@@ -33,7 +33,7 @@
 - [x] [(#50) Sending Email, SMS](https://github.com/phongnguyend/Practical.CleanArchitecture/issues/50)
   + [x] Monolith
   + [x] ModularMonolith
-  + [ ] Microservices
+  + [x] Microservices
   + [ ] Blazor  
   + [x] Angular
   + [x] ReactJs
