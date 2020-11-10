@@ -34,7 +34,7 @@
   + [x] Monolith
   + [x] ModularMonolith
   + [x] Microservices
-  + [ ] Blazor  
+  + [x] Blazor  
   + [x] Angular
   + [x] ReactJs
   + [x] VueJs
