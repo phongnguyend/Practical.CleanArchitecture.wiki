@@ -41,7 +41,6 @@
   + [x] VueJs
 - [ ] Roles Management
 - [ ] Secrets Management
-- [ ] Exchange Rate Management
 - [ ] Import & Export
 - [ ] Lookup Tables
 - [ ] Localization & Globalization
