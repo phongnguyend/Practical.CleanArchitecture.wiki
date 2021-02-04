@@ -40,7 +40,6 @@
   + [x] VueJs
 - [ ] Roles Management
 - [ ] Secrets Management
-- [ ] Deadline Management
 - [ ] Exchange Rate Management
 - [ ] Import & Export
 - [ ] Lookup Tables
