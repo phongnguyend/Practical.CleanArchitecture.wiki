@@ -40,7 +40,7 @@
   + [x] ReactJs
   + [x] VueJs
 - [ ] Roles Management
-- [ ] Secrets Management
-- [ ] Import & Export
+- [x] Secrets Management
+- [x] Import & Export
 - [ ] Lookup Tables
 - [ ] Localization & Globalization
